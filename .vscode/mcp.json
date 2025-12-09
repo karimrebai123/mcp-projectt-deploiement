@@ -1,0 +1,23 @@
+{
+  "servers": {
+    "sayHello": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "main.py"]
+    },
+    "calculator": {
+      "type": "http",
+      "url": "https://mycalculator.fastmcp.app/mcp"
+    },
+    "airport": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "flights_server.py"]
+    },
+    "book": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "openlibrary_server.py"]
+    }
+  }
+}
